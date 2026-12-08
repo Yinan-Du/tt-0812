@@ -9,11 +9,17 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+in_0 = 0; in_1 = 0 -> no lights
+in_0 = 0; in_1 = 1 -> no lights
+in_0 = 1; in_1 = 0 -> no lights
+in_0 = 1; in_1 = 1 -> lights
 
 ## How to test
 
-Explain how to use your project
+in_0 = 0; in_1 = 0 -> no lights
+in_0 = 0; in_1 = 1 -> no lights
+in_0 = 1; in_1 = 0 -> no lights
+in_0 = 1; in_1 = 1 -> lights
 
 ## External hardware
 
